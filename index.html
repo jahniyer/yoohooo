@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>yo get on 😭</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+    body {
+      background-color: #faaae1;
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+      margin: 0;
+      padding: 0 20px;
+      transition: background-color 0.3s;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      font-weight: 800;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 30px;
+      color: #aaa;
+    }
+
+    button {
+      background: #fff;
+      color: #000;
+      border: none;
+      padding: 15px 35px;
+      border-radius: 999px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin: 5px;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      background: #e1cbfd;
+      transform: scale(1.05);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 20px;
+      font-size: 0.9rem;
+      color: #555;
+    }
+
+    /* Evil effect */
+    .evil {
+      animation: flashRed 0.5s infinite;
+    }
+
+    @keyframes flashRed {
+      0% { background-color: red; }
+      50% { background-color: darkred; }
+      100% { background-color: red; }
+    }
+
+    /* Heaven effect */
+    .heaven {
+      background: linear-gradient(to bottom, #87ceeb, #ffffff);
+      color: #000;
+    }
+
+    .cloud {
+      font-size: 5rem;
+      opacity: 0.7;
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+  <h1>get on the game guys </h1>
+  <p>i found a good roblox horror game....dont make daddy wait or else 😠😠😠</p>
+
+  <div id="buttons">
+    <button onclick="yesClick()">yes group leader im getting on now😩</button>
+    <button onclick="noClick()">no bruh</button>
+  </div>
+
+
+  <script>
+    function yesClick() {
+      alert('bout time 😩🙏');
+    }
+
+    function noClick() {
+      document.body.classList.add('evil');
+      document.body.innerHTML = `
+        <h1>no.....?😈</h1>
+        <p>group leader is angry now... all hell breaks loose! >:c </p>
+        <button onclick="sorryClick()" style="margin-top:20px; padding:15px 30px; font-size:1.1rem; border-radius:999px;">sorry 😇</button>
+      `;
+    }
+
+    function sorryClick() {
+      document.body.className = 'heaven';
+      document.body.innerHTML = `
+        <h1>i forgive u gng 😇</h1>
+        <div class="cloud" style="top:50px; left:30px;">☁️</div>
+        <div class="cloud" style="top:120px; left:150px;">☁️</div>
+        <div class="cloud" style="top:200px; left:80px;">☁️</div>
+      `;
+    }
+  </script>
+</body>
+</html>
+
